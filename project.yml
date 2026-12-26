@@ -16,3 +16,8 @@ packages:
         runtime: 'go:1.25'
         environment: {}
         parameters: {}
+        limits:
+          timeout: 5000
+          # Not a documented DigitalOcean key; experiment for droplets#15.
+          # If the deploy rejects it, remove this line and keep the timeout.
+          concurrency: 3
